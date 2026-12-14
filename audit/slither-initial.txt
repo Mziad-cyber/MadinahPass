@@ -1,0 +1,30 @@
+'npx hardhat clean' running (wd: /mnt/c/Users/Abdullah/Desktop/MadinahPass)
+'npx hardhat clean --global' running (wd: /mnt/c/Users/Abdullah/Desktop/MadinahPass)
+'npx hardhat compile --force' running (wd: /mnt/c/Users/Abdullah/Desktop/MadinahPass)
+INFO:Detectors:
+Detector: timestamp
+MadinahPass.createSlot(uint256,uint256,uint256,uint256) (contracts/MadinahPass.sol#147-174) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(startTime > block.timestamp,Invalid start time) (contracts/MadinahPass.sol#155)
+MadinahPass.issueTicket(uint256,address) (contracts/MadinahPass.sol#187-213) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp < slot.startTime,Booking closed) (contracts/MadinahPass.sol#196)
+MadinahPass.validateTicket(uint256) (contracts/MadinahPass.sol#217-236) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp >= slot.startTime,Too early) (contracts/MadinahPass.sol#230)
+	- require(bool,string)(block.timestamp <= slot.endTime,Slot expired) (contracts/MadinahPass.sol#231)
+MadinahPass.cancelTicket(uint256) (contracts/MadinahPass.sol#240-257) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp < slot.startTime,Cancellation period ended) (contracts/MadinahPass.sol#248-251)
+MadinahPass.transferTicket(uint256,address) (contracts/MadinahPass.sol#261-282) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp < slot.startTime,Transfer period ended) (contracts/MadinahPass.sol#277)
+MadinahPass.expireTicket(uint256) (contracts/MadinahPass.sol#286-300) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp > slot.endTime,Slot not ended) (contracts/MadinahPass.sol#294)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: immutable-states
+MadinahPass.admin (contracts/MadinahPass.sol#7) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+INFO:Slither:. analyzed (1 contracts with 102 detectors), 7 result(s) found

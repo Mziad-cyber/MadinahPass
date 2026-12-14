@@ -1,0 +1,26 @@
+'npx hardhat clean' running (wd: /mnt/c/Users/Abdullah/Desktop/MadinahPass)
+'npx hardhat clean --global' running (wd: /mnt/c/Users/Abdullah/Desktop/MadinahPass)
+'npx hardhat compile --force' running (wd: /mnt/c/Users/Abdullah/Desktop/MadinahPass)
+INFO:Detectors:
+Detector: timestamp
+MadinahPass.createSlot(uint256,uint256,uint256,uint256) (contracts/MadinahPass.sol#146-173) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(startTime > block.timestamp,Invalid start time) (contracts/MadinahPass.sol#154)
+MadinahPass.issueTicket(uint256,address) (contracts/MadinahPass.sol#186-212) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp < slot.startTime,Booking closed) (contracts/MadinahPass.sol#195)
+MadinahPass.validateTicket(uint256) (contracts/MadinahPass.sol#216-235) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp >= slot.startTime,Too early) (contracts/MadinahPass.sol#229)
+	- require(bool,string)(block.timestamp <= slot.endTime,Slot expired) (contracts/MadinahPass.sol#230)
+MadinahPass.cancelTicket(uint256) (contracts/MadinahPass.sol#239-256) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp < slot.startTime,Cancellation period ended) (contracts/MadinahPass.sol#247-250)
+MadinahPass.transferTicket(uint256,address) (contracts/MadinahPass.sol#260-281) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp < slot.startTime,Transfer period ended) (contracts/MadinahPass.sol#276)
+MadinahPass.expireTicket(uint256) (contracts/MadinahPass.sol#285-299) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp > slot.endTime,Slot not ended) (contracts/MadinahPass.sol#293)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Slither:. analyzed (1 contracts with 102 detectors), 6 result(s) found

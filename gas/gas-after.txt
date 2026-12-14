@@ -1,0 +1,16 @@
+MADINAHPASS - OPTIMIZED GAS REPORT
+Network: Hardhat Local
+Solidity: 0.8.28
+Optimizer: Enabled
+Optimizer Runs: 200
+
+Contract Deployment: 1953365 gas
+Add Operator: 45448 gas
+Create Attraction: 96467 gas
+Create Time Slot: 170647 gas
+Issue Ticket: 132972 gas
+Transfer Ticket: 41907 gas
+Validate Ticket: 45111 gas
+
+Main optimization: Solidity compiler optimizer enabled with 200 runs.
+Additional optimization: createAttraction string parameter changed from memory to calldata.

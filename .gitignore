@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+
+!.env.example
+
+# Hardhat generated files
+/cache
+/artifacts
+/coverage
+/coverage.json
+/typechain
+/typechain-types
+
+# Python
+slither-venv/
+__pycache__/
+*.pyc
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local deployment data
+ignition/deployments/chain-31337
+# Frontend generated files
+frontend/node_modules/
+frontend/dist/

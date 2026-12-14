@@ -1,0 +1,11 @@
+MADINAHPASS - GAS BASELINE
+Network: Hardhat Local
+Solidity: 0.8.28
+
+Contract Deployment: 3684761 gas
+Add Operator: 45687 gas
+Create Attraction: 97554 gas
+Create Time Slot: 171519 gas
+Issue Ticket: 133737 gas
+Transfer Ticket: 42438 gas
+Validate Ticket: 45644 gas
