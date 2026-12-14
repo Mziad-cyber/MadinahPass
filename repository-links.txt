@@ -1,0 +1,27 @@
+MadinahPass - Repository and Deployment Links
+
+GitHub Repository:
+https://github.com/Mziad-cyber/MadinahPass
+
+Verified Sepolia Smart Contract:
+https://sepolia.etherscan.io/address/0xC6847Af09c0A5880F7441c698AD55b7476676579#code
+
+Successful Sepolia Transactions:
+
+1. Add operator:
+https://sepolia.etherscan.io/tx/0x07f9af90d77d268a11b39d0d4cbeee5dfd63cbd5d5afdaf0c6d7a7f41e482d25
+
+2. Add verifier:
+https://sepolia.etherscan.io/tx/0xc94b396d0a89bdbfc31f814da213f3940358482be9231a1dec5059465550046d
+
+3. Create attraction:
+https://sepolia.etherscan.io/tx/0xd9f7f0d379bccaee9180a549169db0342d6d8ee001a2b24b47d9d21a94639413
+
+4. Create time slot:
+https://sepolia.etherscan.io/tx/0xb14a961d64bfa1c9b88e3f49a083a5981255df0e7f71125536676d3c7b99516d
+
+5. Issue ticket:
+https://sepolia.etherscan.io/tx/0x72e5da98fca53d0457cf3f10d0bb78baf47673afa3e33ae72fc5b5da8774ec0a
+
+Network: Ethereum Sepolia (test network)
+Contract address: 0xC6847Af09c0A5880F7441c698AD55b7476676579
